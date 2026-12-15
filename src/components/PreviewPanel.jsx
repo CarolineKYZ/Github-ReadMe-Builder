@@ -4,6 +4,9 @@ function PreviewPanel ({name, title, description, bannerChoice, customBannerURL,
     const displayName = name || "Name";
     const displayTitle = title || "Work Title";
     const displayDesc = description || "This is my profile description";
+
+    /// TODO: create utility function for PreviewPanel + MarkdownOutput
+    /// to share this logic for banners
     let bannerURL = "";
 
     if (bannerChoice === "custom"){

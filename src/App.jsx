@@ -11,6 +11,8 @@ function App() {
   const [description, setDescription] = useState("Personal Description");
   const [bannerChoice, setBannerChoice] = useState("ocean");
   const [customBannerURL, setCustomBannerURL] = useState("");
+
+  /// TODO: reliable banner host for images
   const banners = [
     {
         id: "ocean",
@@ -22,6 +24,11 @@ function App() {
         id: "mountains",
         label: "mountains",
         url: "https://i.pinimg.com/1200x/de/8f/c5/de8fc5642a04ba99df119f62d58792b4.jpg"
+    },
+    {
+        id: "forrest",
+        label: "forrest",
+        url: "https://i.pinimg.com/1200x/8d/3c/33/8d3c331b964a413ebd4945acee957cfa.jpg"
     },
     {
         id: "custom",
@@ -64,6 +71,9 @@ function App() {
       name={name}
       title={title}
       description={description}
+      bannerChoice={bannerChoice}
+      customBannerURL={customBannerURL}
+      banners={banners}
     />
        
     </div>

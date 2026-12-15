@@ -40,6 +40,7 @@ function IntroductionEditor ({name, setName, title, setTitle, description, setDe
             >
                 <option value="ocean">Ocean</option>
                 <option value="mountains">Mountain</option>
+                <option value="forrest">Forrest</option>
                 <option value="customURL">Custom URL</option>
             </select>
 
