@@ -1,10 +1,12 @@
 import { useState } from 'react';
 
-function MarkdownOutput ({name, title}){
+function MarkdownOutput ({name, title, description}){
     const [copied, setCopied] = useState(false);
     const markdown = `# Hellow, I'm ${name}!
 
-    ## ${title}`;
+    ## ${title}
+    
+    ${description}`;
 
     async function handleCopy() {
         await navigator.clipboard.writeText(markdown);

@@ -1,7 +1,7 @@
 
 function Header({ title, subtext }) {
 
-    return (
+  return (
     <div>
         <h1>{title}</h1>
         <p>{subtext}</p>
