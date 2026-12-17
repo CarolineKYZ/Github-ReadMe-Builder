@@ -16,17 +16,14 @@ function MarkdownOutput ({name, title, description, bannerChoice, customBannerUR
         bannerURL = selectedBanner?.url || "";
     } 
 
-    const markdown = `
-    <div align="center">
-    <h1> Hellow, I'm ${name}! </h1>
+    const markdown = `<div align="center">
 
-    <p><strong>${title}</strong></p>
-    
-    <p>${description}</p>
-    
-    <img src="${bannerURL}" alt="profile banner" width="695"> 
+<h1>Hellow, I'm ${name}!</h1>
+<p><strong>${title}</strong></p>
+<p>${description}</p>
+<img src="${bannerURL}" alt="profile banner" width="695"> 
 
-    </div>`;
+</div>`;
 
     async function handleCopy() {
         await navigator.clipboard.writeText(markdown);

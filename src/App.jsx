@@ -9,7 +9,7 @@ function App() {
   const [name, setName] = useState("Name");
   const [title, setTitle] = useState("Work Title");
   const [description, setDescription] = useState("Personal Description");
-  const [bannerChoice, setBannerChoice] = useState("ocean");
+  const [bannerChoice, setBannerChoice] = useState("forrest");
   const [customBannerURL, setCustomBannerURL] = useState("");
 
   /// TODO: reliable banner host for images
@@ -36,46 +36,64 @@ function App() {
     }
   ]
 
-
   return (
-    <div>
+    <div className="app-layout">
 
-    <Header 
-      title="README Studio"
-      subtext="Create your perfect GitHub profile." 
-    />
+      <nav className="sidebar">
+        {
+          /* navigation buttons will go here! */
+        }
+      </nav>
 
-    <IntroductionEditor 
-      name={name}
-      setName={setName}
-      title={title}
-      setTitle={setTitle}
-      description={description}
-      setDescription={setDescription}
-      bannerChoice={bannerChoice}
-      setBannerChoice={setBannerChoice}
-      customBannerURL={customBannerURL}
-      setCustomBannerURL={setCustomBannerURL}
-    />
+      <main className="editor-workspace">
 
-    <PreviewPanel 
-      name={name} 
-      title={title} 
-      description={description}
-      bannerChoice={bannerChoice}
-      customBannerURL={customBannerURL}
-      banners={banners}
-    />
+        <section className="customization-panel">
+          <header className="header-tag">
+            <Header 
+              title="README Studio"
+              subtext="Create your perfect GitHub profile." 
+            />
+          </header>
 
-    <MarkdownOutput
-      name={name}
-      title={title}
-      description={description}
-      bannerChoice={bannerChoice}
-      customBannerURL={customBannerURL}
-      banners={banners}
-    />
+          <IntroductionEditor 
+            name={name}
+            setName={setName}
+            title={title}
+            setTitle={setTitle}
+            description={description}
+            setDescription={setDescription}
+            bannerChoice={bannerChoice}
+            setBannerChoice={setBannerChoice}
+            customBannerURL={customBannerURL}
+            setCustomBannerURL={setCustomBannerURL}
+          />
+        </section>
+
        
+        <section className="preview-panel">
+           <h2>Live Preview</h2>
+          <PreviewPanel 
+            name={name} 
+            title={title} 
+            description={description}
+            bannerChoice={bannerChoice}
+            customBannerURL={customBannerURL}
+            banners={banners}
+          />
+        </section>
+
+        <section className="output-panel">
+          <MarkdownOutput
+            name={name}
+            title={title}
+            description={description}
+            bannerChoice={bannerChoice}
+            customBannerURL={customBannerURL}
+            banners={banners}
+          />
+        </section>
+       
+      </main>
     </div>
   );
 }
