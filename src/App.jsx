@@ -71,7 +71,7 @@ function App() {
 
        
         <section className="preview-panel">
-           <h2>Live Preview</h2>
+          <h2>Live Preview</h2>
           <PreviewPanel 
             name={name} 
             title={title} 

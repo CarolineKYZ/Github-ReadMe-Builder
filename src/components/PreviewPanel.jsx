@@ -23,15 +23,19 @@ function PreviewPanel ({name, title, description, bannerChoice, customBannerURL,
     return (
     <div className="preview-container">
         <div className="preview-file-header">
-            <span>README.md</span>
+            <span>User / README.md</span>
         </div>
 
         <div className="preview-contents">
-            <h3>Hello, I'm {displayName}!</h3>
-            <p>{displayTitle}</p>
+            <h2>Hello, I'm {displayName}!</h2>
+            <h3>{displayTitle}</h3>
             <p>{displayDesc}</p>
             {bannerURL ? (
-                <img src={bannerURL} alt="profile banner" width="396px" />
+                <img 
+                    className="preview-banner"
+                    src={bannerURL} 
+                    alt="profile banner" 
+                />
             ) : (
                 <p>No banner selected.</p>
             )}
